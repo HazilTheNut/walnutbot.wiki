@@ -160,8 +160,14 @@ vol sb 50
 
 Swapping to a new Default List, but preceded with playing a specific song:
 ```
+# Swap to new playlist
 jb dfl load ~~/playlists/newlist.playlist
+
+# Empty Jukebox Queue and Current Playing Song
 jb clearqueue
+jb skip
+
+# Place starting song into queue and play it
 jb ~~/starting_song.mp3
-jb play
+jb skip
 ```
