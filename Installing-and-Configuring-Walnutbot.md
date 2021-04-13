@@ -1,3 +1,5 @@
+
+
 # Installing and Configuring Walnutbot
 
 Walnutbot's .jar executable is made to be portable, which simplifies the installation process. However, there are a few steps you need to take in order to get it up and running.
@@ -23,7 +25,7 @@ After creating the Discord bot, unpack the .zip and open the file `config.ini`. 
 
 `token` The Token of the bot you have created. Paste it into the text here to have the Walnutbot client gain control over the Discord bot. If this token is invalid, the bot will completely fail to function.
 
-`command_char` The string of characters needed to initiate a command for this bot. Note: only Discord users need to insert the `command_char` at the start of their messages to run a command. Lines of text sent through the command line, through the UI's console log, or through keybindings do not need to prefix their commands with the `command_char` to properly function. 'command_char' may be of any length, though it is encouraged to keep them short to make the bot easier to use.
+`command_char` The string of characters needed to initiate a command for this bot. Note: only Discord users need to insert the `command_char` at the start of their messages to run a command. Lines of text sent through the command line, through the UI's console log, or through keybindings do not need to prefix their commands with the `command_char` to properly function. `command_char` may be of any length, though it is encouraged to keep them short to make the bot easier to use.
 
 `accept_bot_messages` A boolean value that when set to true enables the bot to receive messages from other Discord bots as commands. Setting this to false can be useful if messages sent from other Discord bots may potentially cause Walnutbot to accidentally run commands.
 
@@ -35,7 +37,7 @@ After creating the Discord bot, unpack the .zip and open the file `config.ini`. 
 
 `status_message` The message of the activity. Substrings `%help%` will be replaced with the help command prefixed with the `command_char`.
 
-`status_show_current_song` A boolean value that when set to true enables the bot to override the status message with a status listing the song it is currently playing.
+`status_show_current_song` A boolean value that when set to true enables the bot to override the status message with a status listing the song it is currently playing in the Jukebox.
 
 ### UI and Input Configuration
 
@@ -44,3 +46,7 @@ After creating the Discord bot, unpack the .zip and open the file `config.ini`. 
 `enable_global_keybinds` A boolean value that when set to true enables the bot to hook into your PC's native keyboard, allowing global, system-wide keybinds of your computer's keyboard.
 
 `enable_midi_input` A boolean value that when set to true enables the bot to read input from connected MIDI devices and interpret them as keybind-able inputs. Although you can connect a MIDI keyboard through this setting, the bot won't play music as if the MIDI device were an instrument (rather, it lets you bind certain notes on the keyboard to a particular command to send to the bot).
+
+## Command Line Arguments
+
+Walnutbot is able to take `-headless` as a command line argument to run the bot in headless mode. Doing so causes the bot to display no GUI, and instead take commands from `System.in`. This setting is useful for those running the bot on a remote, headless server. Additionally, polling user input in the form of global and MIDI keybinds is also disabled while running in headless mode.
