@@ -49,4 +49,4 @@ After creating the Discord bot, unpack the .zip and open the file `config.ini`. 
 
 ## Command Line Arguments
 
-Walnutbot is able to take `-headless` as a command line argument to run the bot in headless mode. Doing so causes the bot to display no GUI, and instead take commands from `System.in`. This setting is useful for those running the bot on a remote, headless server. Additionally, polling user input in the form of global and MIDI keybinds is also disabled while running in headless mode.
+Walnutbot is able to take `-headless` as a command line argument to run the bot in headless mode. Doing so causes the bot to display no GUI and instead take commands from `System.in`. This setting is useful for those running the bot on a remote, headless server. Additionally, polling user input in the form of global and MIDI keybinds is also disabled while running in headless mode.
