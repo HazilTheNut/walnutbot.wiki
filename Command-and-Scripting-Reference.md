@@ -163,5 +163,5 @@ Swapping to a new Default List, but preceded with playing a specific song:
 jb dfl load ~~/playlists/newlist.playlist
 jb clearqueue
 jb ~~/starting_song.mp3
-jb skip
+jb play
 ```
