@@ -1,4 +1,4 @@
-
+[Back to Main Page](https://github.com/HazilTheNut/walnutbot/wiki)
 
 # Installing and Configuring Walnutbot
 
