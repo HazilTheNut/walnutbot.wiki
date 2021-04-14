@@ -13,3 +13,5 @@ Walnutbot is a highly flexible music and soundboard Discord bot designed for use
 [Installation Guide](https://github.com/HazilTheNut/walnutbot/wiki/Installing-and-Configuring-Walnutbot)
 
 [Command and Scripting Reference](https://github.com/HazilTheNut/walnutbot/wiki/Command-and-Scripting-Reference)
+
+[User Interface Walkthrough](https://github.com/HazilTheNut/walnutbot/wiki/User-Interface-Walkthrough)
