@@ -1,3 +1,5 @@
+[Back to Main Page](https://github.com/HazilTheNut/walnutbot/wiki)
+
 # User Interface Walkthrough
 
 Once Walnutbot is correctly configured, its full UI will show, containing a series of tabbed panes. Each controls one major portion of the bot's functionality, whose functionality is explained in the sections below. Commands described have the `command_char` removed from the beginning of the string and leave out their arguments.
