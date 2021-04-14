@@ -66,7 +66,7 @@ The following are the commands supported by Walnutbot:
 | `connect list` |  | Lists all voice channels available to the bot |
 | `disconnect` |  | Makes the bot disconnect from its connected voice channel |
 | `exit` |  | Ends execution of Walnutbot. This command is only recognized in the command line input when running in headless mode |
-| `help` | `[command|page]` | Displays the help message |
+| `help` | `[command\|page]` | Displays the help message |
 | `jb` | `<url>` | Requests a song, putting it on the Jukebox Queue |
 | `jb clearqueue` |  | Clears the Jukebox Queue |
 | `jb deque` | `<pos>` | Removes the song at pos in the Jukebox Queue |
