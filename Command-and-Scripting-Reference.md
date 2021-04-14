@@ -28,7 +28,7 @@ But for it to run correctly, it would have to look like this:
 
 ### Relative File Paths
 
-Walnutbot does not inherently parse relative file paths, and instead includes the macros `~~/` and `~~\`, which will automatically expand themselves into the folder in which the .jar is running from. The demonstration above used the relative file paths to access the `sounds` directory , which occupied the same directory as the .jar executable.
+Walnutbot does not inherently parse relative file paths, and instead includes the macros `~~/` and `~~\`, which will automatically expand themselves into the folder in which the .jar is running from. The demonstration above used the relative file paths to access the `sounds` directory, which occupied the same directory as the .jar executable.
 
 ## Command Permissions
 
@@ -54,7 +54,7 @@ The byte is arranged as follows:
 | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- |
 | *Unused* | *Unused* | *Unused* | *Unused* | *Unused* | INTERNAL* | ADMIN | USER |
 
-Setting a bit to a 1 means users of that type may run the command. For example, setting the byte to a `2` means only admins may run the command, while a `3` allows anyone to run the command. Bit 2, called `INTERNAL`, is always treated as a one, and is exclusively used to describe commands the bot sends to itself.
+Setting a bit to a 1 means users of that type may run the command. For example, setting the byte to a `2` means only Admins may run the command, while a `3` allows anyone to run the command. Bit 2, called `INTERNAL`, is always treated as a one, and is exclusively used to describe commands the bot sends to itself.
 
 ## Command Reference
 
@@ -66,18 +66,18 @@ The following are the commands supported by Walnutbot:
 | `connect list` |  | Lists all voice channels available to the bot |
 | `disconnect` |  | Makes the bot disconnect from its connected voice channel |
 | `exit` |  | Ends execution of Walnutbot. This command is only recognized in the command line input when running in headless mode |
-| `help` | `[command]` | Displays the help message |
+| `help` | `[command|page]` | Displays the help message |
 | `jb` | `<url>` | Requests a song, putting it on the Jukebox Queue |
 | `jb clearqueue` |  | Clears the Jukebox Queue |
 | `jb deque` | `<pos>` | Removes the song at pos in the Jukebox Queue |
-| `jb dfl` | `<page>` | Lists the songs in the Jukebox Default List |
+| `jb dfl` | `[page]` | Lists the songs in the Jukebox Default List |
 | `jb dfl add` | `<url>` | Adds a song to the Jukebox's Default List |
 | `jb dfl disable` |  | Sets the Default List to nothing, disabling it |
 | `jb dfl load` | `<uri>` | Loads a playlist, either online or a local file, as the Default List |
 | `jb dfl modify` | `<pos> [args..]` | Modifies the properties of a Soundboard sound |
 | `jb dfl new` | `<path>` | Creates a new Jukebox playlist and sets the Default List to that new list |
 | `jb dfl remove` | `<pos>` | Remove a song from the Default List |
-| `jb list` | `<page>` | Lists the songs in the Jukebox Queue |
+| `jb list` | `[page]` | Lists the songs in the Jukebox Queue |
 | `jb loop` | `<true\|false>` | Sets whether the Jukebox should loop the currently-playing song |
 | `jb pause` |  | Pauses the Jukebox player |
 | `jb play` |  | Starts / unpauses the Jukebox player |
@@ -164,7 +164,7 @@ sb loud_sound
 vol sb 50
 ```
 
-Swapping to a new Default List, but preceded with playing a specific song:
+Swapping to a new Default List, but play a specific song before pulling random songs from the list:
 ```
 # Swap to new playlist
 jb dfl load ~~/playlists/newlist.playlist
