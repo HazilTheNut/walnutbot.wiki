@@ -1,7 +1,7 @@
 # Walnutbot Wiki
 
 Walnutbot is a highly flexible music and soundboard Discord bot designed for use in TTRPG games, but contains features and capabilities that make it usable in a large variety of situations. It contains the following features:
-* Capability of playing media either form your local disk or from websites online such as Youtube, Soundcloud, and Bandcamp (although it sadly is unable to support playing media from Spotify).
+* Capability of playing media either from your local disk or from websites online such as Youtube, Soundcloud, and Bandcamp (although it sadly is unable to support playing media from Spotify).
 * A Soundboard built for playing short audio and sound effects to boost the tactile feel and fun factor of your games.
 * A Jukebox built with a "set and forget" design to make managing music playback as low-effort as possible. You can set a "default list" from which the bot will play songs at random, and users may request songs to a queue taking priority over the default list.
 * A user interface that lets the bot's admin manipulate and control the bot with just a few clicks.
