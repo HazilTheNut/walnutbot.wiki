@@ -126,7 +126,7 @@ For example, `@12m55s250ms` waits 12 minutes and 55.25 seconds, while `@550ms` o
 
 * `@sb` Waits until the Soundboard is no longer playing. This mode is useful for playing multiple sounds in a row, since playing a sound from the Soundboard interrupts the currently-playing one.
 
-* `@jb` Waits until the Jukebox is no longer handling or loading song requests to place onto the queue. When you make a request to the Jukebox, it takes time to fetch the song from its URL and start playback / store onto the queue, which this delay statement is useful for avoiding such concurrency issues.
+* `@jb` Waits until the Jukebox is no longer handling or loading song requests to place onto the queue. When you make a request to the Jukebox, it takes time to fetch the song from its URL and start playback / store onto the queue. This delay statement is useful for avoiding such concurrency issues.
 
 These delay statements occupy their own line in the script.
 
