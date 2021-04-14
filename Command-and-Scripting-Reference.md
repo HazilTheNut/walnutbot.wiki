@@ -37,8 +37,12 @@ Walnutbot does not inherently parse relative file paths, and instead includes th
 Discord users may be of three types of users when running commands accepted by Walnutbot:
 
 * User : The default state for all Discord users. 
-* Admin : Administrators of the bot, who are typically granted the ability to run more commands. Commands `perms admin add USER#1234` and `perms admin remove USER#1234` manage who has Admin permissions.
-* Blocked : Users who have blocked access from the bot, and cannot run any commands. Commands `perms blocked add USER#1234` and `perms blocked remove USER#1234` manage who is blocked from using the bot.
+* Admin : Administrators of the bot, who are typically granted the ability to run more commands. 
+
+Commands `perms admin add USER#1234` and `perms admin remove USER#1234` manage who has Admin permissions.
+* Blocked : Users who have blocked access from the bot, and cannot run any commands. 
+
+Commands `perms blocked add USER#1234` and `perms blocked remove USER#1234` manage who is blocked from using the bot.
 
 ### Command Permission Bytes
 
