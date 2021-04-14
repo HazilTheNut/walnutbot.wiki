@@ -111,7 +111,7 @@ The `#` symbol, if placed at the start of a line, causes the script parser to ig
 
 ### Timing
 
-The `@` symbol can be used to introduce timing and delays into your scripts when placed at the start of a line. It supports one of two formats:
+The `@` symbol can be used to introduce timing and delays into your scripts when placed at the start of a line. It supports the following formats:
 
 * `@<Time..>` Waits for a fixed amount of time. `<Time..>` is a series of integers suffixed by a unit, which can be one of the following values:
 
