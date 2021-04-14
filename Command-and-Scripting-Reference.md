@@ -107,7 +107,7 @@ jb play
 
 ### Commenting
 
-The `#` symbol, if placed at the start of a line, causes the script parser to ignore it as a comment. You are unable to place comments at the end of lines containing commands.
+The `#` symbol, if placed at the start of a line, causes the script parser to ignore it as a comment. Comments must occupy their line of the text file.
 
 ### Timing
 
