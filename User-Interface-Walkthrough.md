@@ -36,6 +36,8 @@ Once Walnutbot is correctly configured, its full UI will show, containing a seri
 
 ## Jukebox Pane
 
+Note: in the image below, file paths have been obscured, and do not appear as they do in the image when running Walnutbot.
+
 ![An image of the Jukebox pane](https://github.com/HazilTheNut/walnutbot/blob/master/wiki_img/jukebox.png)
 
 | Element # | Function | Associated Command |
