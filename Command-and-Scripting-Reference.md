@@ -172,7 +172,8 @@ jb dfl load ~~/playlists/newlist.playlist
 # Empty Jukebox Queue
 jb clearqueue
 
-# Play a dummy song so that the starting song has something to replace as the current-playing song.
+# Ends the currently-running song while keeping the audio player running.
+# This will queue up another song, but it is soon to be replaced.
 jb skip
 
 # Place starting song into the queue
