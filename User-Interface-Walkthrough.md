@@ -67,7 +67,7 @@ Note: in the image below, file paths have been obscured, and do not appear as th
 
 ## Keybindings Pane
 
-Note: this panel does not appear if both `enable_global_keybinds` and `enable_midi_input` are both set to false in `config.ini`.
+Note: this panel does not appear if `enable_global_keybinds` is set to false in `config.ini`.
 
 ![An image of the Keybinds pane](https://github.com/HazilTheNut/walnutbot/blob/master/wiki_img/keybinds.png)
 
