@@ -20,5 +20,5 @@ Walnutbot is a highly flexible music and soundboard Discord bot designed for use
 
 ## Shameless Plug
 
-Like Walnutbot and feel like you should have payed something for it?
+Like Walnutbot and feel like you should have paid something for it?
 Feel free to [buy me a coffee](https://ko-fi.com/hazilnut).
