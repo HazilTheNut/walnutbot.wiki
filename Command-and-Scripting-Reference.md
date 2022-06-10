@@ -18,7 +18,7 @@ Where `?` is replaced with `command_char`, and each subcommand and argument is s
 
 ### Quotation-Wrapping and Character Escaping
 
-For command arguments containing spaces, you can wrap the whole input string in quotation marks to keep them from being separated. Accordingly, to include quotation marks in an argument, you can use backslashes to escape quotation marks and other backslashes. For example, the command below adds a sound called `"air quotes"` to the Soundboard:
+For command arguments containing spaces, you can wrap the input string in quotation marks to keep them from being separated. Accordingly, to include quotation marks in an argument, you can use backslashes to escape quotation marks and other backslashes. For example, the command below adds a sound called `"air quotes"` to the Soundboard:
 
 `sb add "\"air quotes\"" "~~\\sounds\\air quotes.mp3"`
 
