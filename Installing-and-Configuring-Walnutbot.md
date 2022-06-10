@@ -20,7 +20,7 @@ Walnutbot's .jar executable is made to be portable, which simplifies the install
 * Send Messages
 * Connect
 * Speak
-2. Picking the "bot" scope and the bot's permissions generates a link for you. Follow that link on your web browser and authorize the bot to the servers you would like (given you have the permission to do so).
+2. Picking the "bot" scope and the bot's permissions generates a link for you. Follow that link on your web browser and authorize the bot to the servers you would like (given you have the permission to do so). If you want to add your discord bot to a server for which you do not have the authorization, contact the server's administrator.
 
 ## Setting Up Walnutbot
 
