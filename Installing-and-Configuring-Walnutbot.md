@@ -2,20 +2,25 @@
 
 # Installing and Configuring Walnutbot
 
-Walnutbot's .jar executable is made to be portable, which simplifies the installation process. However, there are a few steps you need to take in order to get it up and running.
+Walnutbot's .jar executable is made to be portable, which simplifies the installation process. However, there are a few steps you need to take in order to get it up and running. You must do the following to create a Discord bot ran by Walnutbot from scratch:
+* Instantiate a new Discord Application and associated bot in the Developer Portal
+* Add the new Discord bot to your server
+* Supply Walnutbot with the bot's token and run the Walnutbot program.
 
-## Creating the Discord Bot
+### Creating the Discord Bot
 
-There are a handful of guides online detailing how to create a Discord bot, which is the first step of installing Walnutbot. Below is a general list of steps needed to instantiate the bot, generate its token, and add it to your server:
 1. Log in to your Discord account and head to their Developer Portal.
 2. In the Developer Portal, click "New Application". In the "General Information" tab, you are able to name the application and give it a description, but these are optional.
-3. Go the "Bot" tab and click "Add Bot" to make your new Application into a Discord Bot. Underneath the "username" field is where you can find your bot's Token, which is needed to get the client supplied by this project to interface with the Discord Bot you just created. Lastly, you are free to have "Requires Ouath2 Grant" left unchecked, as well as leaving all fields under "Privileged Gateway Intents" unchecked. This bot is not complex enough or is spyware in a any form that requires such authorizations.
-4. Once your bot is created, head to the "Oauth2" tab and select the "bot" scope and fill in the following permissions at the very minimum:
+3. Go the "Bot" tab and click "Add Bot" to make your new Application into a Discord Bot. Underneath the "username" field is where you can find your bot's Token, which is needed to get the client supplied by this project to interface with the Discord Bot you just created. Lastly, you are free to have "Requires Ouath2 Grant" left unchecked, as well as leaving all fields under "Privileged Gateway Intents" unchecked. This bot is not complex enough to require such authorizations.
+
+### Adding a Discord Bot to Your Server
+
+1. In the Discord Developer Portal, head to the "Oauth2" tab of your application and select the "bot" scope and fill in the following permissions at the minimum (no additional permissions are required):
 * View Channels
 * Send Messages
 * Connect
 * Speak
-5. Picking the "bot" scope and the bot's permissions generates a link for you. Follow that link on your web browser and authorize the bot to the servers you would like (given you have the permission to do so).
+2. Picking the "bot" scope and the bot's permissions generates a link for you. Follow that link on your web browser and authorize the bot to the servers you would like (given you have the permission to do so).
 
 ## Setting Up Walnutbot
 
@@ -23,7 +28,7 @@ After creating the Discord bot, unpack the .zip and open the file `config.ini`. 
 
 ### Bot Config
 
-`token` The Token of the bot you have created. Paste it into the text here to have the Walnutbot client gain control over the Discord bot. If this token is invalid, the bot will completely fail to function.
+`token` The Token of the bot you have created. Paste it into the text here to have the Walnutbot client gain control over the Discord bot. If this token is invalid, the bot will completely fail to function. **The bot will not work unless you provide a valid token in this field.**
 
 `command_char` The string of characters needed to initiate a command for this bot. Note: only Discord users need to insert the `command_char` at the start of their messages to run a command. Lines of text sent through the command line, through the UI's console log, or through keybindings do not need to prefix their commands with the `command_char` to properly function. `command_char` may be of any length, though it is encouraged to keep them short to make the bot easier to use.
 
