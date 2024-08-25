@@ -14,7 +14,7 @@ This project makes use of the following libraries and services:
 
 ## System Requirements
 
-* Java 8-11
+* Java 18+
 * 256 MB of RAM
 * A stable internet connection
 
