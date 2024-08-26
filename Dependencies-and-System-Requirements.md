@@ -24,7 +24,6 @@ Through the usage of Lavaplayer, Walnutbot's audio player is capable of playing 
 
 Remote Sources:
 
-* YouTube
 * SoundCloud
 * Bandcamp
 * Vimeo
