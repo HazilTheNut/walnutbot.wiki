@@ -6,7 +6,7 @@ This project makes use of the following libraries and services:
 
 [JDA v4.2.0_168](https://github.com/DV8FromTheWorld/JDA)
 
-[Lavaplayer v1.3.73](https://github.com/sedmelluq/lavaplayer)
+[Lavaplayer v1.3.78](https://github.com/sedmelluq/lavaplayer)
 
 [JNativeHook v2.1.0](https://github.com/kwhat/jnativehook)
 
